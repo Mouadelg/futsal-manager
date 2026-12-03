@@ -2,8 +2,9 @@
 name: Task
 about: Tarea o subtarea de una historia de usuario
 title: ''
-labels: ''
+labels: user-story
 assignees: ''
+
 ---
 
 ## 🎯 Objetivo de esta tarea

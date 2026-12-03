@@ -4,6 +4,7 @@ about: Historia de usuario
 title: ''
 labels: user-story
 assignees: ''
+
 ---
 
 ## 🎯 Historia de usuario
