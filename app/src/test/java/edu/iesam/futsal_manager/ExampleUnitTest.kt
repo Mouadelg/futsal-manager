@@ -1,8 +1,12 @@
 package edu.iesam.futsal_manager
 
+import edu.iesam.futsal_manager.features.players.domain.model.FederationStatus
+import edu.iesam.futsal_manager.features.players.domain.model.Player
+import edu.iesam.futsal_manager.features.players.domain.model.PlayerPosition
 import org.junit.Test
 
 import org.junit.Assert.*
+import java.time.LocalDate
 
 /**
  * Example local unit test, which will execute on the development machine (host).
@@ -12,6 +16,11 @@ import org.junit.Assert.*
 class ExampleUnitTest {
     @Test
     fun addition_isCorrect() {
-        assertEquals(4, 2 + 2)
+        val player1 = Player(
+            "1", "Mouad", "El Gharef", LocalDate.of(2004,1,27), FederationStatus.ACTIVE,"PHOTO MOUAD", setOf(PlayerPosition.WINGER,
+                PlayerPosition.PIVOT),8
+        )
+        assertEquals(22, player1.age)
+
     }
 }
