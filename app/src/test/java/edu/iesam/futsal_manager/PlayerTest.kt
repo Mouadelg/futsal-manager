@@ -13,11 +13,11 @@ import java.time.LocalDate
  *
  * See [testing documentation](http://d.android.com/tools/testing).
  */
-class ExampleUnitTest {
+class PlayerTest {
     @Test
-    fun addition_isCorrect() {
+    fun playerAge_isCorrect() {
         val player1 = Player(
-            "1", "Mouad", "El Gharef", LocalDate.of(2004,1,27), FederationStatus.ACTIVE,"PHOTO MOUAD", setOf(PlayerPosition.WINGER,
+            "1", "Mouad", "El Gharef", LocalDate.now().minusYears(22), FederationStatus.ACTIVE,"PHOTO MOUAD", setOf(PlayerPosition.WINGER,
                 PlayerPosition.PIVOT),8
         )
         assertEquals(22, player1.age)
