@@ -10,7 +10,7 @@ data class Player(
     val birthDate: LocalDate,
     val federationStatus: FederationStatus,
     val profilePhotoUri: String?,
-    val position: Set<PlayerPosition>,
+    val positions: Set<PlayerPosition>,
     val shirtNumber: Int?
 ){
     val age: Int

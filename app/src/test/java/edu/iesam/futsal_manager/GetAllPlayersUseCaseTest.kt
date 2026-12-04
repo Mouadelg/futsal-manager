@@ -6,15 +6,15 @@ import org.junit.Test
 
 class GetAllPlayersUseCaseTest(
 
-){
+) {
     @Test
-    fun getPlayers(){
+    fun getAllPlayers_returnsAllPlayers() {
         val playerMockDataSource = PlayerMockDataSource()
         val repository = FakePlayerRepository(playerMockDataSource)
         val getAllPlayersUseCase = GetAllPlayersUseCase(repository)
         val players = getAllPlayersUseCase.invoke()
 
-        assertEquals(playerMockDataSource.getAll(),players)
+        assertEquals(playerMockDataSource.getAll(), players)
     }
 
 
