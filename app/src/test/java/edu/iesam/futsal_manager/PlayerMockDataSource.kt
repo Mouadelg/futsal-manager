@@ -16,7 +16,8 @@ class PlayerMockDataSource {
                 FederationStatus.ACTIVE,
                 null,
                 setOf(PlayerPosition.DEFENDER),
-                5
+                5,
+                "MA"
             ),
 
             Player(
@@ -27,7 +28,8 @@ class PlayerMockDataSource {
                 FederationStatus.ACTIVE,
                 null,
                 setOf(PlayerPosition.GOALKEEPER),
-                1
+                1,
+                "FR"
             ),
 
             Player(
@@ -38,7 +40,8 @@ class PlayerMockDataSource {
                 FederationStatus.PENDING,
                 null,
                 setOf(PlayerPosition.WINGER),
-                null
+                null,
+                "ES"
             ),
 
             Player(
@@ -49,7 +52,8 @@ class PlayerMockDataSource {
                 FederationStatus.ACTIVE,
                 null,
                 setOf(PlayerPosition.PIVOT),
-                9
+                9,
+                "ES"
             ),
 
             Player(
@@ -60,7 +64,8 @@ class PlayerMockDataSource {
                 FederationStatus.ACTIVE,
                 null,
                 setOf(PlayerPosition.WINGER, PlayerPosition.PIVOT),
-                7
+                7,
+                "ES"
             ),
 
             Player(
@@ -71,7 +76,8 @@ class PlayerMockDataSource {
                 FederationStatus.ACTIVE,
                 null,
                 setOf(PlayerPosition.DEFENDER, PlayerPosition.WINGER),
-                4
+                4,
+                "ES"
             ),
 
             Player(
@@ -82,7 +88,8 @@ class PlayerMockDataSource {
                 FederationStatus.NOT_REGISTERED,
                 null,
                 setOf(PlayerPosition.WINGER),
-                null
+                null,
+                "ES"
             ),
 
             Player(
@@ -93,7 +100,8 @@ class PlayerMockDataSource {
                 FederationStatus.ACTIVE,
                 null,
                 setOf(PlayerPosition.GOALKEEPER),
-                13
+                13,
+                "ES"
             )
         )
     }
