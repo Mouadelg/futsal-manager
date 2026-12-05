@@ -22,7 +22,8 @@ class PlayerTest {
                 PlayerPosition.WINGER,
                 PlayerPosition.PIVOT
             ),
-            8
+            8,
+            "ES"
         )
         assertEquals(22, player1.age)
 

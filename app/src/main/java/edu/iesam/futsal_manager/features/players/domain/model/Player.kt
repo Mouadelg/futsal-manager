@@ -11,7 +11,8 @@ data class Player(
     val federationStatus: FederationStatus,
     val profilePhotoUri: String?,
     val positions: Set<PlayerPosition>,
-    val shirtNumber: Int?
+    val shirtNumber: Int?,
+    val nationalityCode: String
 ){
     val age: Int
         get() = Period.between(birthDate, LocalDate.now()).years
