@@ -1,4 +1,4 @@
----
+git ---
 name: User Story (English)
 about: Describe a feature from the user's perspective, including its purpose and acceptance
   criteria.
